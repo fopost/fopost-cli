@@ -43,7 +43,7 @@ Grab the archive for your platform from the
 `checksums.txt`, and put `fopost` on your `PATH`:
 
 ```bash
-tar -xzf fopost_0.3.0_darwin_arm64.tar.gz
+tar -xzf fopost_0.4.0_darwin_arm64.tar.gz
 sudo mv fopost /usr/local/bin/
 fopost version
 ```

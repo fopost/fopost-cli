@@ -5,7 +5,7 @@ Guidance for Claude Code (claude.ai/code) when working in this repository.
 ## What This Is
 
 `github.com/fopost/fopost-cli` — the official FoPost command-line interface. It
-builds a single static binary named `fopost` (version 0.3.0) that wraps the
+builds a single static binary named `fopost` (version 0.4.0) that wraps the
 official Go SDK, `github.com/fopost/fopost-go`. It is distributed through a
 Homebrew tap, GitHub Releases, and `go install`; it is not a library and exports
 no public API.
@@ -97,7 +97,7 @@ Changing one is a breaking change for anyone's script.
 ## Parent dependency
 
 `github.com/fopost/fopost-go` is **published** to the Go module proxy, so CI
-resolves it normally with no shim. It is pinned to the released `v0.4.0` tag; bump
+resolves it normally with no shim. It is pinned to the released `v0.5.0` tag; bump
 it to the next SDK tag when a command needs a newer method.
 
 `go.mod` declares `go 1.25.0`, the floor `golang.org/x/sys` v0.44.0 requires.
@@ -114,7 +114,7 @@ go vet ./...
 gofmt -l .                     # must print nothing
 go run . --help                # try the CLI without installing it
 
-go build -ldflags "-X github.com/fopost/fopost-cli/internal/buildinfo.Version=0.3.0" -o fopost .
+go build -ldflags "-X github.com/fopost/fopost-cli/internal/buildinfo.Version=0.4.0" -o fopost .
 ```
 
 Tests never reach the network. They run the real cobra tree in-process through
